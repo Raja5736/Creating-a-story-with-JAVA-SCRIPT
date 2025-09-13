@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body.dark{
+            background-color: black;
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>The basement</h1>
+    <p id="story1">I wanted to find my friend and he was hiding in the beasement</p>
+    <button onclick="getdark()">get in the mood</button>
+    <div>Write your name if you dare <input type="text" id="name"></div><br></br>
+    <button onclick="scream()">Plz Plz dont click me!</button><br></br><br></br>
+    <button onclick="story()">Tell me what happend</button>
+    
+    <script>
+        function getdark(){
+            document.body.className="dark";
+        }
+        function scream(){
+            var getName=document.getElementById("name").value;
+            alert("I told you not to click! "+getName);
+        }
+        function story(){
+            document.getElementById("story1").innerHTML="Then he found a monster in the basement and he started to follow me too!"
+        }
+
+        
+        
+    </script>
+
+</body>
+</html>
